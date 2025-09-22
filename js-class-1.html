@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Js</title>
+</head>
+<body>
+    <h2 id="heading" onclick="document.getElementById('heading').innerHTML = 'Message from JavaScript!'; document.getElementById('heading').style = 'background-color: green;';">Introduction to JS</h2>
+
+
+    <h3 id="heading-2">This is my third heading..</h3>
+
+    <img src="" alt="image error">
+
+    <button onclick="modifyHtmlElement();">Click</button>
+
+    <button id="btn">Click 2</button>
+
+    <script>
+        const heading = document.getElementById("heading-2");
+        const image = document.querySelector("img");
+        function modifyHtmlElement(){
+            document.getElementById("heading-2").innerHTML = "Another Message from JavaScript!!";
+            document.getElementById("heading-2").style = "text-align: center;"
+        }
+
+        document.querySelector("#btn").addEventListener("click", function(){
+            heading.innerHTML = "Another Message from JavaScript!!";
+            heading.style = "text-align: center; color: red;";
+            image.src = "./lumilab-logo.jpeg";
+        })
+    </script>
+</body>
+</html>

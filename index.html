@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction to DOM</title>
+</head>
+<body>
+    <!-- <h2 id="my_h2" onclick="document.getElementById('my_h2').innerHTML = 'Loading........';">Heading...</h2> -->
+
+    <!-- <h2 id="my_h2">Hello</h2>
+    <button onmouseover="document.getElementById('my_h2').innerHTML = 'Alamin Bin Ahmad';">Click</button> -->
+
+    <div class="con">
+        <img src="" alt="" id="img">
+    </div>
+    <button>Click</button>
+
+    <script>
+        // var, let, const
+        document.querySelector('button').addEventListener('click', function (){
+            //document.getElementById('my_h2').innerHTML = 'Alamin Bin Ahmad';
+            //document.getElementById('my_h2').style = 'color: red;';
+            document.getElementById('img').src = 'lumilab-logo.jpeg';
+            document.getElementById('img').style = 'margin-bottom: 20px';
+        })
+    </script>
+
+    <script src=""></script>
+
+</body>
+</html>

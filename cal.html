@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+<body>
+    <div class="con">
+        <span id="display"></span>
+        <!-- <div class="row">
+            <input type="text" placeholder="" id="screen">
+        </div> -->
+        <div class="row">
+            <input type="number" placeholder="Enter first number" id="firstNumber">
+        </div>
+        <div class="row">
+            <input type="text" placeholder="Enter sign" id="sign">
+        </div>
+        <div class="row">
+            <input type="number" placeholder="Enter second number" id="secondNumber">
+        </div>
+        <button id="btn">=</button>
+    </div>
+
+    <script>
+       
+        const myBtn = document.getElementById("btn");
+        // var firstNumber = document.getElementById("firstNumber");
+
+        // firstNumber.addEventListener('click', function(){
+        //     var firstNumber = document.getElementById("firstNumber").value;
+        //     var screen = document.getElementById("screen");
+        //     screen.value = firstNumber;
+        //     console.log(firstNumber);
+        // })
+
+        
+        myBtn.addEventListener('click', function (){
+            var firstNumber = document.getElementById("firstNumber").value;
+            var sign = document.getElementById("sign").value;
+            var secondNumber = document.getElementById("secondNumber").value;
+            var display = document.getElementById("display");
+
+            if (sign == '+'){
+                display.innerHTML = parseInt(firstNumber) + parseInt(secondNumber);
+            }else if(sign == "-"){
+                display.innerHTML = parseInt(firstNumber) - parseInt(secondNumber);
+            }else if(sign == "/"){
+                display.innerHTML = parseInt(firstNumber) / parseInt(secondNumber);
+            }else if(sign == "x"){
+                display.innerHTML = parseInt(firstNumber) * parseInt(secondNumber);
+            }else{
+                display.innerHTML = sign+" is not recognize!!";
+            }
+        })
+    </script>
+</body>
+</html>
